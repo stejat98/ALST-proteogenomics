@@ -127,13 +127,13 @@ if [ $STEP1_COMPLETE -eq 0 ]; then
     # Use pre-filtered SNP list to avoid low-variance SNPs (per REGENIE recommendations)
     # Use MAF-based filtering for consistency across different sample sizes
     # Priority: MAF0.001 > MAC50 > MAC100 (most conservative first)
-    FILTERED_SNP_LIST="${ALST_REPO}/filtered_snps/chr22_maf0.001.snplist"
+    FILTERED_SNP_LIST="${ALST_FILTERED_SNPS_DIR}/chr22_maf0.001.snplist"
     # Fallback to MAC-based filters if MAF doesn't exist
     if [ ! -f "$FILTERED_SNP_LIST" ]; then
-        FILTERED_SNP_LIST="${ALST_REPO}/filtered_snps/chr22_mac50.snplist"
+        FILTERED_SNP_LIST="${ALST_FILTERED_SNPS_DIR}/chr22_mac50.snplist"
     fi
     if [ ! -f "$FILTERED_SNP_LIST" ]; then
-        FILTERED_SNP_LIST="${ALST_REPO}/filtered_snps/chr22_mac100.snplist"
+        FILTERED_SNP_LIST="${ALST_FILTERED_SNPS_DIR}/chr22_mac100.snplist"
     fi
     
     # Create exclude file for problematic low-variance SNPs that slip through

@@ -24,6 +24,10 @@ RESULTS_DIR <- env_path("ALST_RESULTS_DIR", file.path(ALST_REPO, "results"))
 FIGURES_DIR <- env_path("ALST_FIGURES_DIR", file.path(ALST_REPO, "figures", "output"))
 DATA_DIR    <- env_path("ALST_DATA_DIR",    file.path(ALST_REPO, "data"))
 REF_DIR     <- file.path(DATA_DIR, "reference")
+# Pre-filtered chromosome 22 SNP lists for the REGENIE step 1 null model,
+# produced by gwas_regenie/scripts/prefilter_snps.sh.
+FILTERED_SNPS_DIR <- env_path("ALST_FILTERED_SNPS_DIR",
+                              file.path(ALST_REPO, "filtered_snps"))
 
 # Externally downloaded summary statistics (see data/README.md).
 FINNGEN_DIR <- file.path(DATA_DIR, "finngen_r10")

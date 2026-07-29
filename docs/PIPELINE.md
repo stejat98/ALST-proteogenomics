@@ -31,6 +31,17 @@ less RAM.
 
 ## Stage 2 — Genome-wide association analysis (REGENIE)
 
+First build the chromosome 22 SNP list used by the step 1 null model. REGENIE
+fails on low-variance variants, so step 1 is restricted to variants with minor
+allele count ≥ 100:
+
+```bash
+bash gwas_regenie/scripts/prefilter_snps.sh   # -> $ALST_FILTERED_SNPS_DIR
+```
+
+This needs to run only once; set `ALST_FILTERED_SNPS_DIR` to reuse an existing
+copy. The lists are derived and large, so they are not tracked in git.
+
 ```bash
 sbatch gwas_regenie/scripts/submit_regenie_alst_full_bmiadj.sh    # primary outcome GWAS
 sbatch gwas_regenie/scripts/submit_regenie_alst_full_noBMIadj.sh  # collider-bias sensitivity

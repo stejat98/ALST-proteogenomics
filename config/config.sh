@@ -15,6 +15,10 @@ export ALST_RESULTS_DIR="${ALST_RESULTS_DIR:-${ALST_REPO}/results}"
 export ALST_FIGURES_DIR="${ALST_FIGURES_DIR:-${ALST_REPO}/figures/output}"
 export ALST_DATA_DIR="${ALST_DATA_DIR:-${ALST_REPO}/data}"
 export ALST_LOG_DIR="${ALST_LOG_DIR:-${ALST_REPO}/logs}"
+# Pre-filtered chromosome 22 SNP lists for the REGENIE step 1 null model,
+# produced by gwas_regenie/scripts/prefilter_snps.sh. Large and derived, so kept
+# out of git; point this at an existing copy to skip regenerating them.
+export ALST_FILTERED_SNPS_DIR="${ALST_FILTERED_SNPS_DIR:-${ALST_REPO}/filtered_snps}"
 
 # Cluster / controlled-access inputs (see config/config.example.sh).
 export ALST_REGENIE_SCRATCH="${ALST_REGENIE_SCRATCH:-/n/scratch/users/s/st320/regenie}"

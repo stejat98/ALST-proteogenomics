@@ -119,12 +119,12 @@ if [ $STEP1_COMPLETE -eq 0 ]; then
         awk 'BEGIN {print "ID_1 ID_2 missing sex"; print "0 0 0 D"} {print $1, $2, "0", $5}' "${FAM_PATH}/ukb22.fam" > "$SAMPLE_FILE"
         
         # Use pre-filtered SNP list
-        FILTERED_SNP_LIST="${ALST_REPO}/filtered_snps/chr22_maf0.001.snplist"
+        FILTERED_SNP_LIST="${ALST_FILTERED_SNPS_DIR}/chr22_maf0.001.snplist"
         if [ ! -f "$FILTERED_SNP_LIST" ]; then
-            FILTERED_SNP_LIST="${ALST_REPO}/filtered_snps/chr22_mac50.snplist"
+            FILTERED_SNP_LIST="${ALST_FILTERED_SNPS_DIR}/chr22_mac50.snplist"
         fi
         if [ ! -f "$FILTERED_SNP_LIST" ]; then
-            FILTERED_SNP_LIST="${ALST_REPO}/filtered_snps/chr22_mac100.snplist"
+            FILTERED_SNP_LIST="${ALST_FILTERED_SNPS_DIR}/chr22_mac100.snplist"
         fi
         
         EXCLUDE_FILE="${TMPDIR_STEP1}/exclude_snps.txt"

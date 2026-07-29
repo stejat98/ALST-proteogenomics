@@ -5,8 +5,8 @@
 #SBATCH -p medium
 # Modified version for full strata: processes ONE chromosome per job (to avoid timeouts)
 # Each chromosome takes ~13 hours, so 2-day limit is safe
-#SBATCH -o ${ALST_REPO}/slurm/regenie_full_perchr_%A_%a.out
-#SBATCH -e ${ALST_REPO}/slurm/regenie_full_perchr_%A_%a.err
+#SBATCH -o logs/regenie_full_perchr_%A_%a.out
+#SBATCH -e logs/regenie_full_perchr_%A_%a.err
 
 # REGENIE GWAS array job - PER CHROMOSOME VERSION (for full strata only)
 # Runs Step 1 (null model) once per phenotype, then Step 2 for ONE chromosome only

@@ -8,8 +8,8 @@
 #   - Prediabetes: 3-00:00:00 (medium partition, ~45K individuals)
 #   - Full: 20-00:00:00 (long partition, ~418K individuals)
 # These limits account for sample size scaling and fairshare optimization
-#SBATCH -o ${ALST_REPO}/slurm/regenie_%A_%a.out
-#SBATCH -e ${ALST_REPO}/slurm/regenie_%A_%a.err
+#SBATCH -o logs/regenie_%A_%a.out
+#SBATCH -e logs/regenie_%A_%a.err
 
 # REGENIE GWAS array job
 # Runs Step 1 (null model) and Step 2 (association testing) for one phenotype

@@ -3,7 +3,7 @@
 #SBATCH -t 4:00:00
 #SBATCH --mem=100G
 #SBATCH -p short
-#SBATCH -o ${ALST_REPO}/slurm/generate_inputs_%j.out
+#SBATCH -o logs/generate_inputs_%j.out
 
 # Run generate_inputs.R on a compute node with more memory
 

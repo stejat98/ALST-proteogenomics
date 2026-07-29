@@ -39,7 +39,7 @@ Multiple testing was controlled using Bonferroni correction (P < 0.05/2,923 = 1.
 
 ### ALST GWAS (held-out subsample)
 
-Genome-wide association analysis of ALST was performed using REGENIE (v3.x) in the held-out (non-proteomics) subsample under the full analytic stratum. The covariate model included age, sex, assessment centre, genetic principal components 1–40, household income, and BMI (to yield genetic associations with ALST conditional on body size, consistent with the PWAS estimand).
+Genome-wide association analysis of ALST was performed using REGENIE (v4.1.2) in the held-out (non-proteomics) subsample under the full analytic stratum. The covariate model included age, sex, assessment centre, genetic principal components 1–40, household income, and BMI (to yield genetic associations with ALST conditional on body size, consistent with the PWAS estimand).
 
 REGENIE was run in two steps:
 - **Step 1** (null model): ridge regression on chromosome 22 non-imputed genotypes (block size 1,000; `--lowmem` enabled) to obtain whole-genome predictions.
@@ -134,7 +134,7 @@ These analyses use summary statistics from the Finnish population with zero samp
 
 ## Software
 
-All genome-wide association analyses were performed using REGENIE. Mendelian randomization analyses used the TwoSampleMR R package. Statistical analyses were conducted in R (v4.4.2) with data.table for data manipulation. LD clumping used PLINK 1.9b7.7 (local UKB reference) or the OpenGWAS EUR LD panel. Computations were performed on the Harvard FAS Research Computing cluster (SLURM scheduler).
+All genome-wide association analyses were performed using REGENIE v4.1.2. Mendelian randomization analyses used the TwoSampleMR R package. Statistical analyses were conducted in R (v4.4.2) with data.table for data manipulation. LD clumping used PLINK 1.9b7.7 (local UKB reference) or the OpenGWAS EUR LD panel. Computations were performed on the Harvard FAS Research Computing cluster (SLURM scheduler).
 
 ## Data and code availability
 

@@ -1,0 +1,4 @@
+id.exposure,id.outcome,exposure,outcome,snp_r2.exposure,snp_r2.outcome,correct_causal_direction,steiger_pval,gene,instrument_set,direction,analysis,harmonise_action
+protein_x.1572,ALST_BMIadj,LEP,ALST_BMIadj,0.00189556565973443,2.1051669844199e-06,TRUE,1.23313293054448e-15,LEP,cis,forward,UKB_action1,1
+LEP_deCODE,ALST_BMIadj,LEP_deCODE,ALST_BMIadj,0.000887571923795056,1.05509960332274e-05,TRUE,1.81860327927304e-06,LEP,cis,forward,deCODE_action2,2
+LEP_deCODE,ALST_BMIadj,LEP_deCODE,ALST_BMIadj,0.000887571923795056,1.05509960332274e-05,TRUE,1.81860327927304e-06,LEP,cis,forward,deCODE_action1,1

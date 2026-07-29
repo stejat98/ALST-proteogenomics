@@ -1,0 +1,2 @@
+id.exposure,id.outcome,outcome,exposure,egger_intercept,se,pval
+ALST_BMIadj,MSTN_deCODE,MSTN_deCODE,ALST_BMIadj,0.00180078757696769,0.00205709343040554,0.382763172832997

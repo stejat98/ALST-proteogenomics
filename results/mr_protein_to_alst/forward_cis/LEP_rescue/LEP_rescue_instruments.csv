@@ -1,0 +1,4 @@
+SNP,beta.exposure,se.exposure,pval.exposure,beta.outcome,se.outcome,pval.outcome,effect_allele.exposure,other_allele.exposure,eaf.exposure,gene,instrument_set,direction,F_stat,analysis,harmonise_action
+rs10487505,0.0455701,0.00520985,2.19280493535045e-18,0.00531437,0.00624381,0.394689888123754,G,C,0.50403,LEP,cis,forward,76.5084712710739,UKB_action1,1
+rs56095188,0.0493,0.008758,1.81e-08,0.0127586,0.00672474,0.0577923028308098,A,G,0.33722,LEP,cis,forward,31.6872067014605,deCODE_action2,2
+rs56095188,0.0493,0.008758,1.81e-08,0.0127586,0.00672474,0.0577923028308098,A,G,0.33722,LEP,cis,forward,31.6872067014605,deCODE_action1,1

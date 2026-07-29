@@ -1,0 +1,52 @@
+# --- Individual-level data: never commit ------------------------------------
+# UK Biobank participant data are governed by the Access Management System.
+*.RDS
+*.rds
+*.fst
+*.RData
+*.Rdata
+*.bed
+*.bim
+*.fam
+*.bgen
+*.sample
+*.pgen
+*.pvar
+*.psam
+
+# --- REGENIE inputs and outputs (large; regenerated on scratch) --------------
+inputs/
+filtered_snps/
+*.regenie
+*.regenie.gz
+*.loco
+*_pred.list
+
+# --- Externally downloaded summary statistics (see data/README.md) -----------
+data/external/
+data/finngen_r10/
+data/ukbb_neale/
+data/neale_lab/
+data/causalome/
+
+# --- Job logs ----------------------------------------------------------------
+logs/*
+!logs/.gitkeep
+*.out
+*.err
+slurm-*
+
+# --- Secrets and local configuration -----------------------------------------
+.secrets/
+config/config.local.sh
+.Renviron
+.env
+
+# --- Editor / language cruft --------------------------------------------------
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/

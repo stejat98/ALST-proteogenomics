@@ -1,0 +1,11 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval,gene,instrument_set,direction
+protein_x.12,ALST_BMIadj,ALST_BMIadj,ACAN,MR Egger,58.9721003277027,1,1.59923508844762e-14,ACAN,cis,forward
+protein_x.12,ALST_BMIadj,ALST_BMIadj,ACAN,Inverse variance weighted,76.1240912337018,2,2.95028260493932e-17,ACAN,cis,forward
+protein_x.1039,ALST_BMIadj,ALST_BMIadj,FGF21,Inverse variance weighted,0.576470955259928,1,0.447698927908803,FGF21,cis,forward
+protein_x.1137,ALST_BMIadj,ALST_BMIadj,GDF15,MR Egger,3.85136803670113,3,0.27796743886327,GDF15,cis,forward
+protein_x.1137,ALST_BMIadj,ALST_BMIadj,GDF15,Inverse variance weighted,7.64494662196263,4,0.105485014430363,GDF15,cis,forward
+protein_x.1156,ALST_BMIadj,ALST_BMIadj,GHR,MR Egger,46.6350373824814,8,1.79967720439079e-07,GHR,cis,forward
+protein_x.1156,ALST_BMIadj,ALST_BMIadj,GHR,Inverse variance weighted,49.771338540438,9,1.18930244760923e-07,GHR,cis,forward
+protein_x.1344,ALST_BMIadj,ALST_BMIadj,IGFBP2,Inverse variance weighted,2.02465157884823,1,0.154764415889187,IGFBP2,cis,forward
+protein_x.1345,ALST_BMIadj,ALST_BMIadj,IGFBP3,MR Egger,1.98359723849653,2,0.370908966704281,IGFBP3,cis,forward
+protein_x.1345,ALST_BMIadj,ALST_BMIadj,IGFBP3,Inverse variance weighted,5.3578813068914,3,0.147390347998547,IGFBP3,cis,forward

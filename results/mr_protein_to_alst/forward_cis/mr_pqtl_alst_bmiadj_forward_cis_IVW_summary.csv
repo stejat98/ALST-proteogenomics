@@ -1,0 +1,7 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval,gene,instrument_set,direction
+protein_x.12,ALST_BMIadj,ALST_BMIadj,ACAN,Inverse variance weighted,3,0.168339544516335,0.926884720896301,0.855882017779765,ACAN,cis,forward
+protein_x.1039,ALST_BMIadj,ALST_BMIadj,FGF21,Inverse variance weighted,2,0.0362826626568736,0.0352003056552539,0.302658769141396,FGF21,cis,forward
+protein_x.1137,ALST_BMIadj,ALST_BMIadj,GDF15,Inverse variance weighted,5,-0.157702037461268,0.0609507182167125,0.00967117841304222,GDF15,cis,forward
+protein_x.1156,ALST_BMIadj,ALST_BMIadj,GHR,Inverse variance weighted,10,-0.0482898888840665,0.1088642500338,0.657347033031165,GHR,cis,forward
+protein_x.1344,ALST_BMIadj,ALST_BMIadj,IGFBP2,Inverse variance weighted,2,-0.185222093194237,0.173681488050415,0.286221647699154,IGFBP2,cis,forward
+protein_x.1345,ALST_BMIadj,ALST_BMIadj,IGFBP3,Inverse variance weighted,4,0.105153014401246,0.0676267673948108,0.119969345737365,IGFBP3,cis,forward

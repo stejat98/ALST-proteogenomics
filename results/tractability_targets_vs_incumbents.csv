@@ -1,0 +1,8 @@
+gene,ensembl,SM_top,AB_top,PROTAC_top,SM_any,AB_any,PROTAC_any
+ITIH3,ENSG00000162267,-,GO CC high conf,Half-life Data,False,True,True
+HYAL1,ENSG00000114378,-,UniProt loc high conf,Half-life Data,False,True,True
+INHBB,ENSG00000163083,-,GO CC high conf,-,False,True,False
+INHBA,ENSG00000122641,Structure with Ligand,Advanced Clinical,Database Ubiquitination,True,True,True
+ACVR2B,ENSG00000114739,Structure with Ligand,Advanced Clinical,Database Ubiquitination,True,True,True
+MSTN,ENSG00000138379,-,Advanced Clinical,Small Molecule Binder,False,True,True
+GDF11,ENSG00000135414,-,UniProt loc high conf,-,False,True,False

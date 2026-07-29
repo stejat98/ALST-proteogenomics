@@ -1,0 +1,4 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval,gene,instrument_set,direction,analysis,harmonise_action
+protein_x.1572,ALST_BMIadj,ALST_BMIadj,LEP,Wald ratio,1,0.116619669476257,0.137015499197939,0.394690381867739,LEP,cis,forward,UKB_action1,1
+LEP_deCODE,ALST_BMIadj,ALST_BMIadj,LEP_deCODE,Wald ratio,1,0.258795131845842,0.136404462474645,0.057793243281385,LEP,cis,forward,deCODE_action2,2
+LEP_deCODE,ALST_BMIadj,ALST_BMIadj,LEP_deCODE,Wald ratio,1,0.258795131845842,0.136404462474645,0.057793243281385,LEP,cis,forward,deCODE_action1,1

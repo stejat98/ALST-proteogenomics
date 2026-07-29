@@ -1,0 +1,2 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval
+ALST_BMIadj,MSTN_deCODE,MSTN_deCODE,ALST_BMIadj,Inverse variance weighted,151,-0.00522063652344982,0.00995603201519637,0.600021775937725

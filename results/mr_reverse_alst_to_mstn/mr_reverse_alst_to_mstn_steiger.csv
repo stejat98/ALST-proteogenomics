@@ -1,0 +1,2 @@
+id.exposure,id.outcome,exposure,outcome,snp_r2.exposure,snp_r2.outcome,correct_causal_direction,steiger_pval
+ALST_BMIadj,MSTN_deCODE,ALST_BMIadj,MSTN_deCODE,0.0622770186212324,0.00577976518540467,TRUE,1.82707561052129e-226

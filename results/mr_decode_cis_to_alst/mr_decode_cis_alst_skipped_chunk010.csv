@@ -1,0 +1,15 @@
+gene,reason
+AKR1B1,no_alst_match
+ANXA3,no_sig_cis
+CLU,no_alst_match
+GAL,no_sig_cis
+HBEGF,no_alst_match
+ITGB5,no_sig_cis
+LRTM2,no_sig_cis
+MSLN,no_alst_match
+NOTCH3,harmonise_fail
+PPME1,no_sig_cis
+SOD1,no_sig_cis
+STAT5B,no_sig_cis
+TBC1D5,no_alst_match
+TIMP2,no_alst_match

@@ -1,0 +1,3 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+ALST_BMIadj,MSTN_deCODE,MSTN_deCODE,ALST_BMIadj,MR Egger,204.801801426252,149,0.00165829391306598
+ALST_BMIadj,MSTN_deCODE,MSTN_deCODE,ALST_BMIadj,Inverse variance weighted,205.855131396834,150,0.00168770516396602

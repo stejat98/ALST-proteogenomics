@@ -106,24 +106,4 @@ it, including the public FinnGen, deCODE, and UKB-PPP summary statistics.
 Nothing tracked here is individual level. `.gitignore` blocks the serialized and
 genotype formats (`*.RDS`, `*.fst`, `*.bed`) that could carry participant data.
 
-> **Outstanding before publication.** The ALST GWAS summary statistics are too
-> large to commit, and the working copies under `$ALST_REGENIE_SCRATCH` were
-> purged by the cluster's scratch policy. They need to be regenerated and
-> deposited (for example in the GWAS Catalog or Zenodo), with the DOI recorded
-> here and in the manuscript's data-availability statement.
->
-> Regenerating them does not require repeating stage 1: the exact `pheno.txt`
-> (412,246 participants) and BMI-adjusted `covar.txt` from the original run are
-> still on disk under `$ALST_REGENIE_INPUTS/full/hallmarks_heldout/ALST/`, and
-> REGENIE 4.1.2 — the version used originally — is still installed. Re-running
-> stage 2 alone therefore reproduces the published summary statistics, at an
-> analysed N of 344,792 after complete-case filtering on the covariates.
 
-## Methods
-
-`docs/METHODS_NATURE_MED_DRAFT.md` is the manuscript methods section and the
-authoritative description of the phenotype definition, covariate sets,
-instrument selection, and the concordance definitions used to build the master
-evidence table. `docs/METHODS_GWAS_ALST.md` documents the REGENIE configuration
-in more detail, and `docs/FIGURE_TABLE_CAPTIONS.md` maps every display item to
-the script that produces it.
